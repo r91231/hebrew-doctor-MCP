@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+playground/
+.playground-journal/
+
+# Local settings and files, not part of the project
+.mcp.json
+.claude/
+.backup/
+.github/modernize/

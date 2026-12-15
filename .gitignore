@@ -1,15 +1,60 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
-.pytest_cache/
-dist/
-build/
+*.py[cod]
 *.egg-info/
+*.egg
+build/
+dist/
+
+# virtual environments and dependencies
+.venv/
+venv/
+env/
+ENV/
+node_modules/
+
+# caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.log
+
+# environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+*.secret
+
+# local configuration files that may hold secrets or personal paths
+.mcp.json
+claude_desktop_config.json
+*.local.json
+*.local.toml
+settings.local.*
+
+# editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# local work files, not part of the project
 playground/
 .playground-journal/
-
-# Local settings and files, not part of the project
-.mcp.json
-.claude/
 .backup/
+.claude/
 .github/modernize/

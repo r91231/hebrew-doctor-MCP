@@ -11,8 +11,8 @@ import shutil
 import zipfile
 from pathlib import Path
 
-from hebrew_doctor.encoding import read_as_cp1252
-from hebrew_doctor.reverse import fix_line
+from hebrew_doctor.logic.encoding import read_as_cp1252
+from hebrew_doctor.logic.reverse import fix_line
 
 ROOT = Path(__file__).resolve().parent.parent
 PLAYGROUND = ROOT / "playground"
